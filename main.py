@@ -6,7 +6,7 @@ from sklearn.tree import DecisionTreeClassifier
 from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import LabelEncoder
 import joblib
-df=pd.read_csv('data\orders.csv')
+df=pd.read_csv("data/orders.csv")
 
 
 customers=df.groupby('customer_id')['order_id'].count().reset_index()
